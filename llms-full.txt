@@ -1,0 +1,63 @@
+# Rez Gap Plus LP (Fund I): full text
+
+> Information only. This is not an offer to sell, or a solicitation of an offer to buy, any security. Any offer is made only through the fund's confidential offering documents, which control over anything here. All investments involve risk, including possible loss of principal. Nothing here is investment, legal or tax advice.
+
+Source pages: https://rezgapplus.com/ and https://rezgapplus.com/explainers.html
+
+## Overview
+
+Rez Gap Plus funds the short timing gap inside real estate deals that are already under contract. Capital is placed through the servicer, Real Quick Funds, LLC, for specific closings.
+
+- Fund: Rez Gap Plus LP, Fund I
+- Rez Gap Plus LP is a Delaware limited partnership offered under Rule 506(b) of Regulation D.
+- General partner: Pinecone Capital, LLC (https://pineconegp.com)
+- Servicer: Real Quick Funds, LLC (https://realquickfunds.com)
+- Investment committee: four members, listed at https://pineconegp.com/leadership. The committee, including members from outside the company, keeps control of the underwriting guidelines.
+
+## How it's structured
+
+Five parties, one direction of travel. Capital moves to a title company for a specific closing and is repaid from that closing.
+
+1. Approved investors (limited partners): people the general partner knows and has approved, investing through the offering documents. They commit capital to the fund.
+2. Rez Gap Plus LP: the fund (Fund I), managed by Pinecone Capital, LLC as general partner. It places capital under a servicing agreement.
+3. Real Quick Funds, LLC: the servicer, which underwrites and services each transaction and wires to escrow for one named closing.
+4. Title company and escrow: a neutral closing agent that holds and releases funds under closing instructions, and funds the closing for the borrower.
+5. Real estate investors: the borrowers, wholesalers and operators closing short, defined transactions.
+
+Not every transaction runs entirely through escrow. Exceptions and their risks are described in the offering documents. Paul Brown is affiliated with both the general partner and the servicer; that relationship and its conflicts are disclosed in the offering documents.
+
+## Life of a deal (illustrative only; every deal differs)
+
+1. Contract signed: an investor has a property under contract and needs short-term closing capital.
+2. Underwriting: the servicer reviews the deal, the parties, the contracts and the exit.
+3. Title verified: title company, closing agent and wire instructions are checked before any wire.
+4. Funds to escrow: capital is wired to the title company for that named closing.
+5. Closing and repayment: the deal closes and the advance is repaid from closing proceeds.
+6. Reported to investors: the quarter's activity is summarized in the next letter and statement.
+
+Timing varies by transaction. Risks of short-term transactional lending, including delays, failed closings and loss of capital, are described in the offering documents.
+
+## Reporting and documents
+
+Paul Brown writes a letter to limited partners every quarter. Letters are for limited partners only and are not for distribution. Cadence and statement timing follow the offering documents.
+
+Documents are not posted on this website. The private placement memorandum, limited partnership agreement, subscription documents, quarterly letters, quarterly fund statements, Schedule K-1, Form D notice filing and servicing agreement summary are available only to approved investors in the investor portal, which also handles e-signing and subscriptions.
+
+## Plain-English notes (educational only; not a description of fund terms)
+
+Earnest money deposit (EMD): when a buyer signs a purchase contract, they usually put down a deposit to show the seller they're serious. It's held by the title company until closing. Short-term capital can cover that deposit for a buyer who is short on time or cash, and comes back when the deal closes or under the contract terms.
+
+Double close: a property is bought and resold in two back-to-back closings, often on the same day. The middle buyer needs funds for the first closing before the second buyer's money arrives. Transactional capital covers that first closing and is repaid from the second.
+
+How escrow works: a title or escrow company is a neutral third party. It holds money and documents and releases them only when the conditions in the closing instructions are met. Escrow reduces some risks but does not remove them; closings can be delayed or fail.
+
+## Access
+
+The investor room is available only to investors approved by Pinecone Capital, LLC, with whom it has a pre-existing, substantive relationship. Access is by introduction and request only, and approval is at the general partner's discretion. Requesting access does not make anyone eligible to invest.
+
+## Contact
+
+- Paul Brown, Founder & Managing Member, Pinecone Capital, LLC
+- Investor relations: admin@pineconegp.com
+- Office: 1873 W Traverse Pkwy, E521, Lehi, UT 84048
+- Legal: https://pineconegp.com/legal
